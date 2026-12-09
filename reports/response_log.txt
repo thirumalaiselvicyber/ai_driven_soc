@@ -1,0 +1,12 @@
+2026-12-08 16:46:52 | ACTION: SIMULATED BLOCK | IP: 172.16.5.7 | reason: anomaly z-score 2.58
+2026-12-08 16:46:52 | ACTION: SIMULATED BLOCK | IP: 10.0.0.55 | reason: anomaly z-score 2.58
+2026-12-08 16:46:52 | ACTION: SIMULATED BLOCK | IP: 192.168.1.99 | reason: anomaly z-score 2.58
+2026-12-08 16:56:29 | ACTION: SIMULATED BLOCK | IP: 172.16.5.7 | reason: anomaly z-score 2.58
+2026-12-08 16:56:29 | ACTION: SIMULATED BLOCK | IP: 10.0.0.55 | reason: anomaly z-score 2.58
+2026-12-08 16:56:29 | ACTION: SIMULATED BLOCK | IP: 192.168.1.99 | reason: anomaly z-score 2.58
+2026-12-08 17:15:48 | ACTION: SIMULATED BLOCK | IP: 172.16.5.7 | reason: anomaly z-score 2.58
+2026-12-08 17:15:48 | ACTION: SIMULATED BLOCK | IP: 10.0.0.55 | reason: anomaly z-score 2.58
+2026-12-08 17:15:48 | ACTION: SIMULATED BLOCK | IP: 192.168.1.99 | reason: anomaly z-score 2.58
+2026-12-08 18:27:25 | ACTION: SIMULATED BLOCK | IP: 172.16.5.7 | reason: anomaly z-score 2.58
+2026-12-08 18:27:25 | ACTION: SIMULATED BLOCK | IP: 10.0.0.55 | reason: anomaly z-score 2.58
+2026-12-08 18:27:25 | ACTION: SIMULATED BLOCK | IP: 192.168.1.99 | reason: anomaly z-score 2.58

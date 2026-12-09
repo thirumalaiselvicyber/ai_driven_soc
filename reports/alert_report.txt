@@ -1,0 +1,15 @@
+===== AI-SOC ALERT REPORT =====
+Total login events: 335
+Successful logins: 273
+
+ALERT: Possible brute-force attack from 172.16.5.7 (15 failed attempts)
+ALERT: Possible brute-force attack from 192.168.1.30 (3 failed attempts)
+ALERT: Possible brute-force attack from 192.168.1.28 (4 failed attempts)
+ALERT: Possible brute-force attack from 192.168.1.18 (3 failed attempts)
+ALERT: Possible brute-force attack from 10.0.0.55 (8 failed attempts)
+ALERT: Possible brute-force attack from 192.168.1.99 (12 failed attempts)
+
+FAST ATTACK DETECTION
+ALERT: 3 failed logins from 172.16.5.7 within 6 seconds
+ALERT: 3 failed logins from 10.0.0.55 within 9 seconds
+ALERT: 3 failed logins from 192.168.1.99 within 6 seconds

@@ -1,0 +1,7 @@
+===== AI ANOMALY REPORT =====
+Average failure %: 20.59
+Spread (standard deviation): 30.78
+
+ANOMALY: 172.16.5.7 | failure % = 100.0 | z-score = 2.58
+ANOMALY: 10.0.0.55 | failure % = 100.0 | z-score = 2.58
+ANOMALY: 192.168.1.99 | failure % = 100.0 | z-score = 2.58
