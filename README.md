@@ -40,9 +40,24 @@ A beginner-friendly Python project that reads login logs, detects suspicious act
 Detected attacker IPs: `172.16.5.7`, `10.0.0.55`, `192.168.1.99`
 
 ## Limitations and future work
+
+## Real-time monitoring (simulation)
+
+`src/simulate_live_logs.py` writes a new login event to `logs/live_logs.csv` every second and injects a fake attack burst every 20 seconds. `src/monitor.py` watches that file, reads only the new lines, and raises an alert when one IP has 3 failed logins within 60 seconds. It then writes the IP to `reports/live_blocked_ips.txt` and records a simulated block in `reports/response_log.txt`.
+
+To try it, open two terminals:
+
+1. Terminal 1: `python src\simulate_live_logs.py`
+2. Terminal 2: `python src\monitor.py`
+
+Press Ctrl + C in each terminal to stop.
 ## Sample output
 
 ![SOC run output](screenshort/soc_run_output.png)
+
+### Anomaly chart
+
+![Failed login rate per IP](reports/failure_chart.svg)
 
 
 - All data is fictional, and the blocking is a simulation.

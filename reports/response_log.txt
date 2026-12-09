@@ -10,3 +10,7 @@
 2026-12-08 18:27:25 | ACTION: SIMULATED BLOCK | IP: 172.16.5.7 | reason: anomaly z-score 2.58
 2026-12-08 18:27:25 | ACTION: SIMULATED BLOCK | IP: 10.0.0.55 | reason: anomaly z-score 2.58
 2026-12-08 18:27:25 | ACTION: SIMULATED BLOCK | IP: 192.168.1.99 | reason: anomaly z-score 2.58
+2026-12-09 12:38:47 | ACTION: SIMULATED BLOCK | IP: 172.16.5.7 | reason: anomaly z-score 2.58
+2026-12-09 12:38:47 | ACTION: SIMULATED BLOCK | IP: 10.0.0.55 | reason: anomaly z-score 2.58
+2026-12-09 12:38:47 | ACTION: SIMULATED BLOCK | IP: 192.168.1.99 | reason: anomaly z-score 2.58
+2026-12-09 13:49:32 | ACTION: SIMULATED BLOCK (live monitor) | IP: 10.0.0.77 | reason: 3 failed logins within 60 seconds
